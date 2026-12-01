@@ -1,16 +1,9 @@
 <h1>Oii, aqui é a Gi!</h1>
 
-<p>Sou desenvolvedora na <strong>Tunad</strong> e formada em Sistemas de Informação pela <strong>FIAP</strong>.</p><br>
+<p>Sou desenvolvedora na <strong>Tunad</strong> e formada em Sistemas de Informação pela <strong>FIAP</strong>.</p>
 <p>No dia a dia trabalho com C# e SQL Server, e aqui vocês encontram meus projetos e estudos.</p>
 
 <h2>Stats</h2>
-
-<div align="center">
-  <a href="https://github.com/givasques">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=givasques&show_icons=true&theme=nightowl&count_private=true&include_all_commits=true&hide_border=true&locale=pt-br" alt="GitHub stats da Gi" />
-    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=givasques&layout=compact&theme=nightowl&hide_border=true&locale=pt-br&langs_count=8" alt="Linguagens mais usadas" />
-  </a>
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=givasques&theme=nightowl&hide_border=true&locale=pt_BR" alt="GitHub streak" />
