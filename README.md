@@ -6,7 +6,16 @@
 <h2>Stats</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=givasques&theme=nightowl&hide_border=true&locale=pt_BR" alt="GitHub streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=givasques&theme=github_dark" alt="Detalhes do perfil" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=givasques&theme=github_dark" alt="Linguagens por repositório" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=givasques&theme=github_dark" alt="Linguagens por commit" width="49%" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=givasques&locale=pt_BR&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e" alt="Sequência de contribuições" width="100%" />
 </div>
 
 <h2>Tecnologias</h2>
