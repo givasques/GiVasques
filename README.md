@@ -6,8 +6,8 @@
 <h2>Stats</h2>
 
 <div align="center">
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=givasques&theme=github_dark" alt="Linguagens mais usadas" />
-  <img height="160" src="https://streak-stats.demolab.com/?user=givasques&locale=pt_BR&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff&dates=8b949e" alt="Sequência de contribuições" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=givasques&theme=github_dark&title_color=a371f7&text_color=c9d1d9&bg_color=0d1117&border_color=30363d" alt="Linguagens mais usadas" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=givasques&locale=pt_BR&background=0d1117&border=30363d&stroke=30363d&ring=a371f7&fire=a371f7&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=a371f7&sideLabels=a371f7&dates=8b949e" alt="Sequência de contribuições" />
 </div>
 
 <h2>Tecnologias</h2>
